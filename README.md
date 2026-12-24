@@ -17,3 +17,7 @@ Files includes:
 If you use this algorithm, please cite:
 
 > Liu, B., Namdarpour, F., & Chow, J. Y. J. (2024). A districting problem with data reliability constraints for equity analysis. *Transportation Research Part C: Emerging Technologies*, 165, 104759. https://doi.org/10.1016/j.trc.2024.104759
+
+## License
+
+Released under the NYU Non-Commercial Research License. See [LICENSE.md](LICENSE.md). For commercial licensing, contact the NYU Office of Industrial Liaison.
