@@ -11,3 +11,9 @@ Files includes:
 - "NYC Equitable Zoning Generation.ipynb": Jupyter Notebook for NYC Equitable Zoning generation using the Equitable Zone Design Algorithm.
 - "2010 Census Tracts.zip": NYC census tract shapefile.
 - "nyc_nei.csv": Neighboring relationship of NYC census tracts.
+
+## Reference
+
+If you use this algorithm, please cite:
+
+> Liu, B., Namdarpour, F., & Chow, J. Y. J. (2024). A districting problem with data reliability constraints for equity analysis. *Transportation Research Part C: Emerging Technologies*, 165, 104759. https://doi.org/10.1016/j.trc.2024.104759
